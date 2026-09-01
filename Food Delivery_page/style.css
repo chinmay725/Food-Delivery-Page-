@@ -67,8 +67,12 @@ img {
     display: block;
 }
 
-.p-top {
+/* .p-top {
     padding-top: 10rem;
+} */
+
+.p-top {
+    padding-top: 3rem;
 }
 
 .text-center {
@@ -157,9 +161,14 @@ img {
 
 /* Section styling */
 
-.hero-section {
+/* .hero-section {
     min-height: calc(100vh - 14vh);
-}
+} */
+
+ .hero-section {
+        min-height: 0;
+        padding-block: 3rem;
+    }
 
 .container,
 .image-container,
